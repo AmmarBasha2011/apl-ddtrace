@@ -1,0 +1,20 @@
+{
+  "name": "ddtrace",
+  "package": "ddtrace",
+  "version": "1.0.0",
+  "title": "مكتبة ddtrace — تتبع Datadog للغة APL",
+  "description": "تتبع Datadog. كلمات عربية للغة APL تلف حزمة ddtrace.",
+  "entry": "ddtrace_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ddtrace"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ddtrace"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ddtrace"
+}
